@@ -1,7 +1,10 @@
 # GOL! Mini Soccer
 
-A 2D canvas soccer game for the make.fun Best Soccer Game bounty
-(`best-soccer-game-20261207-1600`): blue (you) against red (the computer),
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/AhmadTurki182/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/AhmadTurki182/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+A 2D canvas soccer game for the [make.fun Best Soccer Game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) ($100 in USDC): blue (you) against red (the computer),
 four a side, two-minute matches that can end in a win, a draw or a loss.
 
 ## Play
